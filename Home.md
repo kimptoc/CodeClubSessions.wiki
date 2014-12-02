@@ -54,14 +54,15 @@
 - Prefer to use Google Chrome browser, need to check with school – probably during the trial session.
 
  
-Rules
+## Rules
 - None given out/nor told the kids, that would just tempt them to break them!
 
 - Suggestion is to perhaps have some ‘unwritten’ rules – if they overstep the mark, then say its not allowed.  For example, no commenting on shared projects, no ‘remixing’
 
-Useful links
+## Useful links
 - scratch lessons - http://projects.codeclub.org.uk/en-GB/index.html
 - scratch cards - http://scratch.mit.edu/help/cards/
 - there are tips/sample presentation for kicking off the course on the club planning checklist page.
 - other scratch learning tools, eg Pluralsight course
 - pluralsight intro to scratch - http://www.pluralsight.com/courses/learning-programming-scratch
+- Code Dojo LA - kids coding resources - http://www.coderdojola.com/coderdojo-la-coding-resources/
