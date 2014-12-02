@@ -64,4 +64,4 @@ Useful links
 - scratch cards - http://scratch.mit.edu/help/cards/
 - there are tips/sample presentation for kicking off the course on the club planning checklist page.
 - other scratch learning tools, eg Pluralsight course
-
+- pluralsight intro to scratch - http://www.pluralsight.com/courses/learning-programming-scratch
