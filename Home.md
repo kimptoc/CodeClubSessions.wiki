@@ -1,6 +1,67 @@
-Welcome to the CodeClubSessions wiki!
+## Welcome to the CodeClubSessions wiki!
 
-Things we could store here:
-* session plans
-* links
-* notes
+### Notes:
+* not using accounts on Scratch site, as school is not comfortable with that - instead will save work locally using USB sticks, but will develop on the website.
+
+## First Session 
+(assumption is that it will go slower, much more guided than the rest)
+
+1) Intro – introduce us, names, goal of the following weeks – to teach them how to write computer games, things like monkeys in space!
+    * Who has a computer at home?
+    * Who like computer games?
+    * What’s your favourite game?
+    * Explain that coding is telling the computer what to do.
+    * Explain that they’ll be using Scratch then moving on to harder languages
+
+2) Demo of first goal – Lost in Space lesson - ship moving to the earth, monkey in space!
+
+3)    Get the children logged in – into PC, into Scratch (if using no accounts, this should be quick) – just go to http://scratch.mit.edu and click on the top “Create” link.
+
+4)    Walk through the basics of the Scratch interface - backdrop, sprites, scripts, costumes, anything else?  Show them the Scratch Cards, which give tips for doing various things. ?? Consider using some of the Pluralsight Scratch course to introduce basics??
+
+5)    Walk through the Lost in Space session – do it page by page , show them , then get them to do it (and repeat) – aim to keep everyone at same stage. Kids who complete things quickly should help those who don't, as well as the volunteers.
+
+6)    5-10 mins before the end, get everyone to save their work (to usb sticks). 
+
+7)    Wrap up – feedback, what did they like/dislike, "everyone worked hard", will complete this next lesson (if not completed).  Maybe demo the next project now, as a taster?
+
+ 
+## Subsequent Sessions
+1)    Intro – who we are, what we are going to do today
+
+2)    Children work on the lesson themselves, with our (and each others) help as needed (not as guided as first session) - but then maybe we should?  Might help ensure all complete a minimum level.
+
+3)    Our aim is for all children to be at the same stage in the lesson, to progress a minimum amount.  Some will be more advanced than others, in which case direct them to the "challenge" parts of the session.  And/or get them to help the others...
+
+4)    Wrap-up – feedback, what’s in next session
+
+ 
+## Admin
+- Own accounts, our school is not keen on this – suggest kids save work offline, save to a usb stick. You can use Scratch without an account. Questions: How can they look at stuff at home - Email themselves...?
+
+- Tracking progress, between sessions – aiming for everyone to be at the same stage, so should not be a big requirement and will probably be done by the school. Do we need to keep a register?  Some kids will miss sessions, eg due to sickness etc.
+
+- Flash cards for Scratch – there are several one page sheets available covering specific tasks in Scratch – will print/laminate a few of each of these.  http://scratch.mit.edu/help/cards/   
+
+- Lesson plans – print out enough for one per child, print some for several sessions in advance, just in case some are real keen, have done it at home etc. Probably better to print out some of the 'extra' sessions for advanced kids
+
+- Order of sessions, as per new CodeClub/Scratch projects guide: 1) Lost in Space 2) Rock Band 3) Balloons 4) ChatBot 5) Paint Box 6) Boat Race
+
+- Keywords – there are several keywords used in the Scratch environment – stage, script, sprite, costume, etc.  Would be good to have a little guide/screenshot highlighting what is what. 
+
+- Does the classroom whiteboard/monitor work ok with scratch – use school laptop? Something to check before/during the trial session.
+
+- Prefer to use Google Chrome browser, need to check with school – probably during the trial session.
+
+ 
+Rules
+- None given out/nor told the kids, that would just tempt them to break them!
+
+- Suggestion is to perhaps have some ‘unwritten’ rules – if they overstep the mark, then say its not allowed.  For example, no commenting on shared projects, no ‘remixing’
+
+Useful links
+- scratch lessons - http://projects.codeclub.org.uk/en-GB/index.html
+- scratch cards - http://scratch.mit.edu/help/cards/
+- there are tips/sample presentation for kicking off the course on the club planning checklist page.
+- other scratch learning tools, eg Pluralsight course
+
