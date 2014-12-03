@@ -3,6 +3,10 @@
 ### Notes:
 * not using accounts on Scratch site, as school is not comfortable with that - instead will save work locally using USB sticks, but will develop on the website.
 
+### Per session prep work:
+* have current and next lesson or two printed, ready to use
+* have all lesson resources on volunteer USB sticks, so that we can copy to student machines/USB sticks, as needed (at lesson start, perhaps)
+
 ## First Session 
 (assumption is that it will go slower, much more guided than the rest)
 
