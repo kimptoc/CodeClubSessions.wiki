@@ -6,6 +6,8 @@
 ## First Session 
 (assumption is that it will go slower, much more guided than the rest)
 
+0) Have the webpage on screen for first lesson - includes the demo of the finished project and the teacher notes (if needed)
+
 1) Intro – introduce us, names, goal of the following weeks – to teach them how to write computer games, things like monkeys in space!
     * Who has a computer at home?
     * Who like computer games?
