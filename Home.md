@@ -72,3 +72,4 @@
 - other scratch learning tools, eg Pluralsight course
 - pluralsight intro to scratch - http://www.pluralsight.com/courses/learning-programming-scratch
 - Code Dojo LA - kids coding resources - http://www.coderdojola.com/coderdojo-la-coding-resources/
+- [Python Resources](./PythonResources)
