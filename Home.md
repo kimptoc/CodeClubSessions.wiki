@@ -2,6 +2,7 @@
 
 ### Notes:
 * not using accounts on Scratch site, as school is not comfortable with that - instead will save work locally using USB sticks, but will develop on the website.
+* seems to be quite a variety of skill levels, so perhaps split the children into several groups, so each can work on 'appropriate' level lessons.
 
 ### Per session prep work:
 * have current and next lesson or two printed, ready to use
