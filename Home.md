@@ -75,3 +75,4 @@
 - pluralsight intro to scratch - http://www.pluralsight.com/courses/learning-programming-scratch
 - Code Dojo LA - kids coding resources - http://www.coderdojola.com/coderdojo-la-coding-resources/
 - [Python Resources](./PythonResources)
+- CodeClub on GitHub - https://github.com/CodeClub
