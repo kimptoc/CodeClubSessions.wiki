@@ -16,7 +16,7 @@
   1. Intro – introduce us, names, goal of the following weeks – to teach them how to write computer games, things like monkeys in space!
 
     * Who has a computer at home?
-    * Who like computer games?
+    * Who likes computer games?
     * What’s your favourite game?
     * Explain that coding is telling the computer what to do.
     * Explain that they’ll be using Scratch then moving on to harder languages
