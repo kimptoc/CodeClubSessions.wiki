@@ -76,3 +76,4 @@
 - Code Dojo LA - kids coding resources - http://www.coderdojola.com/coderdojo-la-coding-resources/
 - [Python Resources](./PythonResources)
 - CodeClub on GitHub - https://github.com/CodeClub
+- Hour of Code - http://hourofcode.com/nl/en
