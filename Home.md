@@ -77,3 +77,4 @@
 - [Python Resources](./PythonResources)
 - CodeClub on GitHub - https://github.com/CodeClub
 - Hour of Code - http://hourofcode.com/nl/en
+- [WebHosting Options](./WebHosting)
