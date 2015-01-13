@@ -5,8 +5,10 @@
 * seems to be quite a variety of skill levels, so perhaps split the children into several groups, so each can work on 'appropriate' level lessons.
 
 ### Per session prep work:
+* setup classroom - desks, laptops on desks, started/logged in, turn on whiteboard, getting what we want onscreen. The children should help.
 * have current and next lesson or two printed, ready to use
 * have all lesson resources on volunteer USB sticks, so that we can copy to student machines/USB sticks, as needed (at lesson start, perhaps)
+* work will get lost.  If following along with the class, may need to help them catchup. If working individually, probably good practice to redo it
 
 ## First Session 
 (assumption is that it will go slower, much more guided than the rest)
@@ -33,15 +35,16 @@
 
   7.    Wrap up – feedback, what did they like/dislike, "everyone worked hard", will complete this next lesson (if not completed).  Maybe demo the next project now, as a taster?
 
+  8.    NOTE: Its unlikely that they will complete the first lesson.  So probably that's to be done in the next session, probably working individually.
  
 ## Subsequent Sessions
   1.    Intro – who we are, what we are going to do today
 
   2.    Children work on the lesson themselves, with our (and each others) help as needed (not as guided as first session) - but then maybe we should?  Might help ensure all complete a minimum level.
 
-  3.    Our aim is for all children to be at the same stage in the lesson, to progress a minimum amount.  Some will be more advanced than others, in which case direct them to the "challenge" parts of the session.  And/or get them to help the others...
+  3.    Our aim is for all children to be at roughly the same stage in the lesson, to progress a minimum amount.  Some will be more advanced than others, in which case direct them to the "challenge" parts of the session.  And/or get them to help the others...
 
-  4.    Wrap-up – feedback, what’s in next session
+  4.    Wrap-up – "show and tell" - demonstrate one or two projects that were worked on (ideally by the child themselves), feedback, what’s in next session
 
  
 ## Admin
