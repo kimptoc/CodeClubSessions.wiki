@@ -2,7 +2,10 @@
 
 ### Notes:
 * not using accounts on Scratch site, as school is not comfortable with that - instead will save work locally using USB sticks, but will develop on the website.
-* seems to be quite a variety of skill levels, so perhaps split the children into several groups, so each can work on 'appropriate' level lessons.
+* seems to be quite a variety of skill levels, so perhaps split the children into several groups, so each can work on 'appropriate' level lessons. And/or perhaps get the advanced ones to help the ones still working through the project.  They could also prepare to demonstrate it - eg copy to usb, put onto whiteboard PC - explain the results and what was easy/hard to do.
+* also consider giving them 'tinker time' to 'try things out'
+* if child has completed the project, then recruit them as a helper for the whole session
+* consider stopping halfway through to share whats been done so far, things learned, tips etc.
 
 ### Per session prep work:
 * setup classroom - desks, laptops on desks, started/logged in, turn on whiteboard, getting what we want onscreen. The children should help.
