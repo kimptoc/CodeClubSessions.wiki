@@ -2,7 +2,7 @@
 
 ### Notes:
 * not using accounts on Scratch site, as school is not comfortable with that - instead will save work locally using USB sticks, but will develop on the website.
-* seems to be quite a variety of skill levels, so perhaps split the children into several groups, so each can work on 'appropriate' level lessons. And/or perhaps get the advanced ones to help the ones still working through the project.  They could also prepare to demonstrate it - eg copy to usb, put onto whiteboard PC - explain the results and what was easy/hard to do.
+* seems to be quite a variety of skill levels, so perhaps later consider splitting the children into several groups, so each can work on 'appropriate' level lessons. And/or perhaps get the advanced ones to help the ones still working through the project.  They could also prepare to demonstrate it - eg copy to usb, put onto whiteboard PC - explain the results and what was easy/hard to do.
 * also consider giving them 'tinker time' to 'try things out'
 * if child has completed the project, then recruit them as a helper for the whole session
 * consider stopping halfway through to share whats been done so far, things learned, tips etc.
@@ -11,7 +11,7 @@
 * setup classroom - desks, laptops on desks, started/logged in, turn on whiteboard, getting what we want onscreen. The children should help.
 * have current and next lesson or two printed, ready to use
 * have all lesson resources on volunteer USB sticks, so that we can copy to student machines/USB sticks, as needed (at lesson start, perhaps)
-* work will get lost.  If following along with the class, may need to help them catchup. If working individually, probably good practice to redo it
+* work will get lost.  If following along with the class, may need to help them catchup. If working individually, probably good practice for them to redo it
 * after each session, one of the attendees to send email to everyone involved with updates on progress, things needs for next time, etc. - e.g. complete lesson 2, need to bring set of lesson 3 for everyone.  
 
 ## First Session 
@@ -35,7 +35,7 @@
 
   5.    Walk through the Lost in Space session – do it page by page , show them , then get them to do it (and repeat) – aim to keep everyone at same stage. Kids who complete things quickly should help those who don't, as well as the volunteers.
 
-  6.    5-10 mins before the end, get everyone to save their work (to usb sticks). 
+  6.    5-10 mins before the end, get everyone to save their work (to usb sticks). Ensure USB sticks are labeled.
 
   7.    Wrap up – feedback, what did they like/dislike, "everyone worked hard", will complete this next lesson (if not completed).  Maybe demo the next project now, as a taster?
 
@@ -56,17 +56,19 @@
 
 - Tracking progress, between sessions – aiming for everyone to be at the same stage, so should not be a big requirement and will probably be done by the school. Do we need to keep a register?  Some kids will miss sessions, eg due to sickness etc.
 
-- Flash cards for Scratch – there are several one page sheets available covering specific tasks in Scratch – will print/laminate a few of each of these.  http://scratch.mit.edu/help/cards/   
+- Flash cards for Scratch – there are several one page sheets available covering specific tasks in Scratch – we have laminated a few of each of these - should be at the school.  http://scratch.mit.edu/help/cards/   
 
-- Lesson plans – print out enough for one per child, print some for several sessions in advance, just in case some are real keen, have done it at home etc. Probably better to print out some of the 'extra' sessions for advanced kids
+- Lesson plans – print out enough for one per child, print some for several sessions in advance, just in case some are real keen, have done it at home etc. Probably better to print out some of the 'extra'/later sessions for advanced kids who completed lessons already - so they can do those and still follow along for lessons they have not done before.
 
 - Order of sessions, as per new CodeClub/Scratch projects guide: 1) Lost in Space 2) Rock Band 3) Balloons 4) ChatBot 5) Paint Box 6) Boat Race
 
+- Need to identify/print the extra/advanced lessons so they are handy.
+
 - Keywords – there are several keywords used in the Scratch environment – stage, script, sprite, costume, etc.  Would be good to have a little guide/screenshot highlighting what is what. 
 
-- Does the classroom whiteboard/monitor work ok with scratch – use school laptop? Something to check before/during the trial session.
+- the classroom whiteboard/monitor works ok with scratch – via the school laptop.
 
-- Prefer to use Google Chrome browser, need to check with school – probably during the trial session.
+- Prefer to use Google Chrome browser, need to check with school .
 
  
 ## Rules
