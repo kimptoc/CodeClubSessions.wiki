@@ -12,6 +12,7 @@
 * have current and next lesson or two printed, ready to use
 * have all lesson resources on volunteer USB sticks, so that we can copy to student machines/USB sticks, as needed (at lesson start, perhaps)
 * work will get lost.  If following along with the class, may need to help them catchup. If working individually, probably good practice to redo it
+* after each session, one of the attendees to send email to everyone involved with updates on progress, things needs for next time, etc. - e.g. complete lesson 2, need to bring set of lesson 3 for everyone.  
 
 ## First Session 
 (assumption is that it will go slower, much more guided than the rest)
