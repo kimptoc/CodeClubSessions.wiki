@@ -86,4 +86,5 @@
 - [Python Resources](./PythonResources)
 - CodeClub on GitHub - https://github.com/CodeClub
 - Hour of Code - http://hourofcode.com/nl/en
+- Barclays Coding Playground, get a taste of coding at your local branch - http://barclayscodeplayground.co.uk/ 
 - [WebHosting Options](./WebHosting)
