@@ -89,3 +89,4 @@
 - Barclays Coding Playground, get a taste of coding at your local branch - http://barclayscodeplayground.co.uk/ 
 - [WebHosting Options](./WebHosting)
 - Doctor Who and coding - http://www.bbc.co.uk/cbbc/games/doctor-who-game - uses Unity, separate download
+- EDX Scratch Programming course - https://www.edx.org/course/programming-scratch-harveymuddx-cs002x#.VM_i23CsXuX
