@@ -91,3 +91,4 @@
 - Doctor Who and coding - http://www.bbc.co.uk/cbbc/games/doctor-who-game - uses Unity, separate download
 - EDX Scratch Programming course - https://www.edx.org/course/programming-scratch-harveymuddx-cs002x#.VM_i23CsXuX
 - PencilCode - coffeescript and turtles - http://guide.pencilcode.net/
+- CodeKingdoms - perhaps the future of Code Club - http://www.codekingdoms.com/
