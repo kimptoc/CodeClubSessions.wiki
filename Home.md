@@ -92,3 +92,4 @@
 - EDX Scratch Programming course - https://www.edx.org/course/programming-scratch-harveymuddx-cs002x#.VM_i23CsXuX
 - PencilCode - coffeescript and turtles - http://guide.pencilcode.net/
 - CodeKingdoms - perhaps the future of Code Club - http://www.codekingdoms.com/
+- Minecraft mod'ing course for kids - http://www.learntomod.com/
