@@ -94,3 +94,4 @@
 - CodeKingdoms - perhaps the future of Code Club - http://www.codekingdoms.com/
 - Minecraft mod'ing course for kids - http://www.learntomod.com/
 - JS tutor - https://www.javascript.com/
+- Lots more 'Coding in the Classroom' resources via this link - http://www.edtechsmith.com/coding-in-the-classroom.html
