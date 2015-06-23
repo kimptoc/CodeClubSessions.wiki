@@ -1,0 +1,11 @@
+Handy
+- IF THEN ELSE - https://www.youtube.com/watch?v=fVUL-vzrIcM
+- How the internet works - https://www.youtube.com/watch?v=xOJTUuw62v4&feature=youtu.be
+- Functions - https://www.youtube.com/watch?v=8T5acEwfJbw
+- loops - https://www.youtube.com/watch?v=hYvcoRkAkOU
+- loop until - https://www.youtube.com/watch?v=jsUN0NV5RfQ
+- pair programming - https://www.youtube.com/watch?v=vgkahOzFH2Q
+
+Inspirational
+- Code.org - https://www.youtube.com/user/CodeOrg
+- Code Club - scroll down - https://www.codeclub.org.uk/ 
