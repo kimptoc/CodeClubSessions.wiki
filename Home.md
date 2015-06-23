@@ -99,3 +99,4 @@
   - https://jsfiddle.net/
   - http://jsbin.com/?html,output
 - Code Academy - http://www.codecademy.com/schools/curriculum
+- [Coding Related (short) videos](./CodingVideos)
