@@ -16,5 +16,4 @@ Inspirational
 
 Random
 - Drone Racing - https://www.youtube.com/watch?v=bR4Gq9qfpnM
-- Things you didn't know existed - https://www.youtube.com/watch?v=B5LAEMJX_FM
-- 
+- Things you didn't know existed - https://www.youtube.com/watch?v=B5LAEMJX_FM 
