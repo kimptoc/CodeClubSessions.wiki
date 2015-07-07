@@ -12,3 +12,9 @@ Inspirational
 - Coding is a superpower! - https://www.youtube.com/watch?v=Bwiln7v0fdc
 - IoT example - https://www.youtube.com/watch?v=fFqEx--b7hU
 - What is IoT - https://www.youtube.com/watch?v=wL34vK-On3o
+- Arduino & Scratch - https://www.youtube.com/watch?v=hrZOCmlOjiQ
+
+Random
+- Drone Racing - https://www.youtube.com/watch?v=bR4Gq9qfpnM
+- Things you didn't know existed - https://www.youtube.com/watch?v=B5LAEMJX_FM
+- 
