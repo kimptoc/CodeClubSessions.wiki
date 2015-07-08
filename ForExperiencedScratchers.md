@@ -1,0 +1,3 @@
+Random ideas...
+
+- DIY gamer kit - http://projects.codeclub.org.uk/en-GB/14_twsu_01/index.html  - £35+ per kit.
