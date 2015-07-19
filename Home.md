@@ -100,5 +100,6 @@
   - https://jsfiddle.net/
   - http://jsbin.com/?html,output
 - Code Academy - http://www.codecademy.com/schools/curriculum
+- 8 sites that teach to code for free - http://www.infoworld.com/article/2949214/it-training/8-free-sites-that-teach-you-how-to-program.html#slide1
 - [Coding Related (short) videos](./CodingVideos)
 - [What to do in year 2 for experienced Scratch-ers](./ForExperiencedScratchers)
