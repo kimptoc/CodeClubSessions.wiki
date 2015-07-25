@@ -7,6 +7,7 @@ Handy
 - pair programming - https://www.youtube.com/watch?v=vgkahOzFH2Q
 
 Inspirational
+- 3 mins on why coding! https://www.youtube.com/watch?v=IDFAg9oluv8
 - Code.org - https://www.youtube.com/user/CodeOrg
 - Code Club - scroll down - https://www.codeclub.org.uk/ 
 - Coding is a superpower! - https://www.youtube.com/watch?v=Bwiln7v0fdc
