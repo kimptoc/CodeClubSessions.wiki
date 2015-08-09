@@ -8,4 +8,4 @@ Random ideas...
 - GameMaker Studio - https://www.yoyogames.com/learn
 - Online dev eg Cloud9 - https://c9.io/
 - or meteor direct - https://www.meteor.com/
-- Devoxx4kids - http://www.devoxx4kids.org/
+- Devoxx4kids - http://www.devoxx4kids.org/ - for teenagers
