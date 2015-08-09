@@ -6,3 +6,5 @@ Random ideas...
 - TouchDevelop and MicroBIT - https://www.touchdevelop.com/microbit
 - Kodu and MicroBIT - http://www.kodugamelab.com/bbc-microbit/
 - GameMaker Studio - https://www.yoyogames.com/learn
+- Online dev eg Cloud9 - https://c9.io/
+- or meteor direct - https://www.meteor.com/
