@@ -10,3 +10,4 @@ Random ideas...
 - or meteor direct - https://www.meteor.com/
 - Devoxx4kids - http://www.devoxx4kids.org/ - for teenagers
 - Minecraft modding - https://github.com/AdityaGupta1/minecraft-modding-book
+- Nodebots? http://www.sitepoint.com/an-introduction-to-nodebots/?utm_source=nodeweekly&utm_medium=email
