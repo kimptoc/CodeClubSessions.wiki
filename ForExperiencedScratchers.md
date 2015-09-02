@@ -1,5 +1,6 @@
 Random ideas...
 
+- NodeSchool - http://nodeschool.io/index.html#workshoppers using Cloud9 https://c9.io/
 - Hackety Hack - learn Ruby - http://www.hackety.com/
 - DIY gamer kit - http://projects.codeclub.org.uk/en-GB/14_twsu_01/index.html  - £35+ per kit.
 - BBC Micro BIT - seems Code Club will have some - http://blog.codeclub.org.uk/2015/07/09/bbc-microbit-launches-in-london/
