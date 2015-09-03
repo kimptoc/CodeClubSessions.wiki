@@ -1,3 +1,6 @@
+##TODO - update this based on plans for this year
+Also - consider mixing in code.org courses, like https://studio.code.org/s/course2/stage/6/puzzle/1
+
 ## Welcome to the CodeClubSessions wiki!
 
 ### Notes:
