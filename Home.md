@@ -1,6 +1,3 @@
-##TODO - update this based on plans for this year
-Also - consider mixing in code.org courses, like https://studio.code.org/s/course2/stage/6/puzzle/1
-
 ## Welcome to the CodeClubSessions wiki!
 
 ### Notes:
@@ -9,6 +6,8 @@ Also - consider mixing in code.org courses, like https://studio.code.org/s/cours
 * also consider giving them 'tinker time' to 'try things out'
 * if child has completed the project, then recruit them as a helper for the whole session
 * consider stopping halfway through to share whats been done so far, things learned, tips etc.
+* For those struggling with a whole Scratch lesson, consider mixing in code.org courses, like https://studio.code.org/s/course2/stage/6/puzzle/1.  Should give a flavour of Scratch, without trying to do a whole/big lesson.
+
 
 ### Per session prep work:
 * setup classroom - desks, laptops on desks, started/logged in, turn on whiteboard, getting what we want onscreen. The children should help.
