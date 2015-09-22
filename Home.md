@@ -4,7 +4,7 @@ Also - consider mixing in code.org courses, like https://studio.code.org/s/cours
 ## Welcome to the CodeClubSessions wiki!
 
 ### Notes:
-* not using accounts on Scratch site, as school is not comfortable with that - instead will save work locally using USB sticks, but will develop on the website.
+* not using accounts on Scratch site, as school is not comfortable with that - instead will save work to the children's network drive.  If there are issues with that, we have a few USB sticks as a last resort. However Scratch will still be used on the website -not the local/offline version.
 * seems to be quite a variety of skill levels, so perhaps later consider splitting the children into several groups, so each can work on 'appropriate' level lessons. And/or perhaps get the advanced ones to help the ones still working through the project.  They could also prepare to demonstrate it - eg copy to usb, put onto whiteboard PC - explain the results and what was easy/hard to do.
 * also consider giving them 'tinker time' to 'try things out'
 * if child has completed the project, then recruit them as a helper for the whole session
@@ -15,39 +15,40 @@ Also - consider mixing in code.org courses, like https://studio.code.org/s/cours
 * have current and next lesson or two printed, ready to use
 * have all lesson resources on volunteer USB sticks, so that we can copy to student machines/USB sticks, as needed (at lesson start, perhaps)
 * work will get lost.  If following along with the class, may need to help them catchup. If working individually, probably good practice for them to redo it
-* after each session, one of the attendees to send email to everyone involved with updates on progress, things needs for next time, etc. - e.g. complete lesson 2, need to bring set of lesson 3 for everyone.  
+* after each session, one of the attendees to send email to everyone involved (use the mailing list) with updates on progress, things needs for next time, etc. - e.g. complete lesson 2, need to bring set of lesson 3 for everyone.  
 
 ## First Session 
 (assumption is that it will go slower, much more guided than the rest)
 
-  0. Have the webpage on screen for first lesson - includes the demo of the finished project and the teacher notes (if needed)
+  0. Have the webpage on screen for first lesson (Rock Band) - includes the demo of the finished project and the teacher notes (if needed)
 
-  1. Intro – introduce us, names, goal of the following weeks – to teach them how to write computer games, things like monkeys in space!
+  1. Intro – introduce us, names, goal of the following weeks – to teach them how to write computer games, things like our own computerised rock band!
 
     * Who has a computer at home?
     * Who likes computer games?
     * What’s your favourite game?
+    * Does anyone know what coding is?
     * Explain that coding is telling the computer what to do.
     * Explain that they’ll be using Scratch then moving on to harder languages
 
-  2. Demo of first goal – Lost in Space lesson - ship moving to the earth, monkey in space!
+  2. Demo of first goal – Rock Band lesson - make some noise, bang the drum!
 
-  3.    Get the children logged in – into PC, into Scratch (if using no accounts, this should be quick) – just go to http://scratch.mit.edu and click on the top “Create” link.
+  3.    Get the children logged in – into PC, into Scratch – just go to http://scratch.mit.edu and click on the top “Create” link.
 
   4.    Walk through the basics of the Scratch interface - backdrop, sprites, scripts, costumes, anything else?  Show them the Scratch Cards, which give tips for doing various things. ?? Consider using some of the Pluralsight Scratch course to introduce basics??
 
-  5.    Walk through the Lost in Space session – do it page by page , show them , then get them to do it (and repeat) – aim to keep everyone at same stage. Kids who complete things quickly should help those who don't, as well as the volunteers.
+  5.    Walk through the first few pages of Rock Band session – do it page by page , show them , then get them to do it (and repeat) – aim to keep everyone at same stage. Kids who complete things quickly should help those who don't, as well as the volunteers.
 
-  6.    5-10 mins before the end, get everyone to save their work (to usb sticks). Ensure USB sticks are labeled.
+  6.    5 mins before the end, get everyone to save their work (to their network drive). Should have been doing this along the way.
 
   7.    Wrap up – feedback, what did they like/dislike, "everyone worked hard", will complete this next lesson (if not completed).  Maybe demo the next project now, as a taster?
 
   8.    NOTE: Its unlikely that they will complete the first lesson.  So probably that's to be done in the next session, probably working individually.
  
 ## Subsequent Sessions
-  1.    Intro – who we are, what we are going to do today
+  1.    Intro – who we are, what we are going to do today (optional - usually they just dive into things before we arrive)
 
-  2.    Children work on the lesson themselves, with our (and each others) help as needed (not as guided as first session) - but then maybe we should?  Might help ensure all complete a minimum level.
+  2.    Children work on the lesson themselves, with our (and each others) help as needed (not as guided as first session) (- but then maybe we should?  Might help ensure all complete a minimum level.)
 
   3.    Our aim is for all children to be at roughly the same stage in the lesson, to progress a minimum amount.  Some will be more advanced than others, in which case direct them to the "challenge" parts of the session.  And/or get them to help the others...
 
@@ -55,15 +56,15 @@ Also - consider mixing in code.org courses, like https://studio.code.org/s/cours
 
  
 ## Admin
-- Own accounts, our school is not keen on this – suggest kids save work offline, save to a usb stick. You can use Scratch without an account. Questions: How can they look at stuff at home - Email themselves...?
+- Student account on Scratch website: our school is not keen on this – kids to save work offline, to their network drive. You can use Scratch without an account. Questions: How can they look at stuff at home - Email themselves...?
 
-- Tracking progress, between sessions – aiming for everyone to be at the same stage, so should not be a big requirement and will probably be done by the school. Do we need to keep a register?  Some kids will miss sessions, eg due to sickness etc.
+- Tracking progress:  Last year we kept a register of who had attended and who had done what. Some of the children seemed to be vaguely keen on getting things "ticked"
 
 - Flash cards for Scratch – there are several one page sheets available covering specific tasks in Scratch – we have laminated a few of each of these - should be at the school.  http://scratch.mit.edu/help/cards/   
 
-- Lesson plans – print out enough for one per child, print some for several sessions in advance, just in case some are real keen, have done it at home etc. Probably better to print out some of the 'extra'/later sessions for advanced kids who completed lessons already - so they can do those and still follow along for lessons they have not done before.
+- Lesson plans – print out enough for one per child, print some for several sessions in advance, just in case some are real keen, have done it at home etc. Probably better to print out some of the 'extra'/later sessions for advanced kids who completed lessons already - so they can do those and still follow along for lessons they have not done before.  Can also view these online, if needed.  Note, you will need the Code Club id/pin code to access these.
 
-- Order of sessions, as per new CodeClub/Scratch projects guide: 1) Lost in Space 2) Rock Band 3) Balloons 4) ChatBot 5) Paint Box 6) Boat Race
+- Order of sessions, as per 2015-16 CodeClub/Scratch projects guide: 1) Rock Band 2) Lost in Space 3) Ghostbusters 4) ChatBot 5) Paint Box 6) Boat Race
 
 - Need to identify/print the extra/advanced lessons so they are handy.
 
