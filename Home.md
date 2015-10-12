@@ -6,7 +6,6 @@
 * also consider giving them 'tinker time' to 'try things out'
 * if child has completed the project, then recruit them as a helper for the whole session
 * consider stopping halfway through to share whats been done so far, things learned, tips etc.
-* For those struggling with a whole Scratch lesson, consider mixing in code.org courses, like https://studio.code.org/s/course2/stage/6/puzzle/1.  Should give a flavour of Scratch, without trying to do a whole/big lesson.
 
 
 ### Per session prep work:
@@ -79,6 +78,11 @@
 
 - Suggestion is to perhaps have some ‘unwritten’ rules – if they overstep the mark, then say its not allowed.  For example, no commenting on shared projects, no ‘remixing’
 
+## Suggestions for those struggling/not interested in Scratch/want something more bitesized
+- Doctor Who and coding - http://www.bbc.co.uk/cbbc/games/doctor-who-game - uses Unity, separate download
+- CodeKingdoms - perhaps the future of Code Club - http://www.codekingdoms.com/
+- Code.org - https://studio.code.org/s/course2/stage/6/puzzle/1.  
+
 ## Useful links
 - scratch lessons - http://projects.codeclub.org.uk/en-GB/index.html
 - scratch cards - http://scratch.mit.edu/help/cards/
@@ -92,10 +96,8 @@
 - Hour of Code - http://hourofcode.com/nl/en
 - Barclays Coding Playground, get a taste of coding at your local branch - http://barclayscodeplayground.co.uk/ 
 - [WebHosting Options](./WebHosting)
-- Doctor Who and coding - http://www.bbc.co.uk/cbbc/games/doctor-who-game - uses Unity, separate download
 - EDX Scratch Programming course - https://www.edx.org/course/programming-scratch-harveymuddx-cs002x#.VM_i23CsXuX
 - PencilCode - coffeescript and turtles - http://guide.pencilcode.net/
-- CodeKingdoms - perhaps the future of Code Club - http://www.codekingdoms.com/
 - Minecraft mod'ing course for kids - http://www.learntomod.com/
 - JS tutor - https://www.javascript.com/
 - Lots more 'Coding in the Classroom' resources via this link - http://www.edtechsmith.com/coding-in-the-classroom.html
