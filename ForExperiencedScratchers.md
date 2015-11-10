@@ -16,3 +16,4 @@ Random ideas...
 - Arduino - http://adilmoujahid.com/posts/2015/07/practical-introduction-iot-arduino-nodejs-plotly/
 - Ohbot - http://ohbot.weebly.com/
 - Lego Connex ??
+- Code.org Star Wars - https://code.org/starwars
