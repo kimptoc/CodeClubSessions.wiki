@@ -18,3 +18,4 @@ Random ideas...
 - Ohbot - http://ohbot.weebly.com/
 - Lego Connex ??
 - Code.org Star Wars - https://code.org/starwars
+- Trinket.io for Python, HTML and blocks - https://trinket.io/
