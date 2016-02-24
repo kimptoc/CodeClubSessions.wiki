@@ -21,3 +21,4 @@ Random ideas...
 - Trinket.io for Python, HTML and blocks - https://trinket.io/
 - or CodePen - http://codepen.io/
 - Erase all Kittens ... https://eraseallkittens.com/
+- X-Ray goggles for web pages - https://webmaker.org/en-US/goggles
