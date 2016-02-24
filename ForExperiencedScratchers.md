@@ -20,3 +20,4 @@ Random ideas...
 - Code.org Star Wars - https://code.org/starwars
 - Trinket.io for Python, HTML and blocks - https://trinket.io/
 - or CodePen - http://codepen.io/
+- Erase all Kittens ... https://eraseallkittens.com/
