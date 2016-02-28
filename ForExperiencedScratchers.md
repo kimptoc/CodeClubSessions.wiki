@@ -10,6 +10,7 @@ Random ideas...
 - Kodu and MicroBIT - http://www.kodugamelab.com/bbc-microbit/
 - GameMaker Studio - https://www.yoyogames.com/learn
 - Online dev eg Cloud9 - https://c9.io/
+  - https://koding.com/
 - or meteor direct - https://www.meteor.com/
 - Devoxx4kids - http://www.devoxx4kids.org/ - for teenagers
 - Minecraft modding - https://github.com/AdityaGupta1/minecraft-modding-book
