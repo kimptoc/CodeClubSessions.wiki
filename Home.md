@@ -88,7 +88,7 @@
 - scratch cards - http://scratch.mit.edu/help/cards/
 - there are tips/sample presentation for kicking off the course on the club planning checklist page.
 - tips for running a Code Club session - https://groups.google.com/forum/#!topic/southeastenglandcodeclub/oaHAfJOeINE
-- other scratch learning tools, eg Pluralsight course
+- other scratch learning tools, eg Pluralsight courses - https://www.pluralsight.com/kids-courses
 - pluralsight intro to scratch - http://www.pluralsight.com/courses/learning-programming-scratch
 - Code Dojo LA - kids coding resources - http://www.coderdojola.com/coderdojo-la-coding-resources/
 - [Python Resources](./PythonResources)
