@@ -1,6 +1,6 @@
 Recently we invited the school to bring the Code Club class to the office.  We sat them at our desks, one each, and they worked on various Code Club sessions.
 
 Here are some videos of what they produced:
-Toby game - https://www.youtube.com/watch?v=s5k6QiX_T1o
-Table Football - https://www.youtube.com/watch?v=wP_5EJBSIo0
-MicroBit - https://www.youtube.com/watch?v=7lSKpR7iGdU
+- Toby game - https://www.youtube.com/watch?v=s5k6QiX_T1o
+- Table Football - https://www.youtube.com/watch?v=wP_5EJBSIo0
+- MicroBit - https://www.youtube.com/watch?v=7lSKpR7iGdU
