@@ -111,3 +111,4 @@
 - [What to do in year 2 for experienced Scratch-ers](./ForExperiencedScratchers)
 - [Using Raspberry Pi & Minecraft](./UsingRaspberryPi)
 - [Robots!](./Robots)
+- [Code Club in the Office](./CodeClubOffice)
