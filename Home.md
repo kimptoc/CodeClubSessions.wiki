@@ -112,3 +112,4 @@
 - [Using Raspberry Pi & Minecraft](./UsingRaspberryPi)
 - [Robots!](./Robots)
 - [Code Club in the Office](./CodeClubOffice)
+- Scratch Projects to make you laugh - https://medium.com/scratchfoundation-blog/10-scratch-projects-that-will-make-you-laugh-bcca9c7b274a#.gxasa8t2i
