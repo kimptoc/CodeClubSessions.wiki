@@ -5,6 +5,7 @@ Handy
 - loops - https://www.youtube.com/watch?v=hYvcoRkAkOU
 - loop until - https://www.youtube.com/watch?v=jsUN0NV5RfQ
 - pair programming - https://www.youtube.com/watch?v=vgkahOzFH2Q
+- programming your teacher to make a sandwich - https://www.youtube.com/watch?v=leBEFaVHllE&feature=youtu.be
 
 Inspirational
 - 3 mins on why coding! https://www.youtube.com/watch?v=IDFAg9oluv8
