@@ -84,6 +84,7 @@
 - Code.org - https://studio.code.org/s/course2/stage/6/puzzle/1.  
 
 ## Useful links
+- General attendance certificate - http://downloads.codeclub.org.uk/GeneralCodeClubCertificate.pdf
 - scratch lessons - http://projects.codeclub.org.uk/en-GB/index.html
 - scratch cards - http://scratch.mit.edu/help/cards/
 - there are tips/sample presentation for kicking off the course on the club planning checklist page.
