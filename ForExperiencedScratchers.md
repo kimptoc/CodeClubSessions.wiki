@@ -7,6 +7,7 @@ Random ideas...
 - BBC Micro BIT - https://www.microbit.co.uk/ - seems Code Club will have some - http://blog.codeclub.org.uk/2015/07/09/bbc-microbit-launches-in-london/ - or buy them here - https://shop.pimoroni.com/products/microbit
 - MicroBit Projects on Code Club - https://www.codeclubprojects.org/en-GB/microbit/
 - TouchDevelop and MicroBIT - https://www.touchdevelop.com/microbit or just TouchDevelop - https://www.touchdevelop.com/app/#
+- MicroBit addons - http://www.zbit-connect.co.uk/
 - Tech will save us - https://www.techwillsaveus.com/microbit/
 - Kodu and MicroBIT - http://www.kodugamelab.com/bbc-microbit/
 - GameMaker Studio - https://www.yoyogames.com/learn
