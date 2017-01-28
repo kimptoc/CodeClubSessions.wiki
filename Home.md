@@ -115,6 +115,7 @@
 - [Code Club in the Office](./CodeClubOffice)
 - Scratch Projects to make you laugh - https://medium.com/scratchfoundation-blog/10-scratch-projects-that-will-make-you-laugh-bcca9c7b274a#.gxasa8t2i
 - Hello Ruby- http://www.helloruby.com/
+- Code Club shop https://shop.spreadshirt.co.uk/codeclub
 
 ## Special scratch projects
 - Snowball fight - https://www.codeclubprojects.org/en-GB/scratch/snowball-fight/
