@@ -86,6 +86,7 @@
 ## Useful links
 - General attendance certificate - http://downloads.codeclub.org.uk/GeneralCodeClubCertificate.pdf
 - Generate a poster to advertise your club - https://github.com/benedfit/codeclub-poster
+- Posters on various computing concepts are available in the Club Hub after you logon to the Code Club website. https://www.codeclub.org.uk/
 - scratch lessons - http://projects.codeclub.org.uk/en-GB/index.html
 - scratch cards - http://scratch.mit.edu/help/cards/
 - there are tips/sample presentation for kicking off the course on the club planning checklist page.
