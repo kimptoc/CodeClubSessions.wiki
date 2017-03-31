@@ -3,3 +3,4 @@ More of a placeholder for now.
 * Free ebooks on learning Python - http://readwrite.com/2011/03/25/python-is-an-increasingly-popu
 * Python for Kids - http://www.nostarch.com/pythonforkids
 * Python Basics - http://www.amazon.co.uk/Python-Basics-Level-Coding-Club/dp/1107658551/ref=sr_1_15?s=books&ie=UTF8&qid=1417641992&sr=1-15&keywords=python+in+books
+* http://jupyter.org/ - more for data analysis - but might be of interest
