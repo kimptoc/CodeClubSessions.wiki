@@ -119,6 +119,7 @@
 - Hello Ruby- http://www.helloruby.com/
 - Code Club shop https://shop.spreadshirt.co.uk/codeclub
 - Code for Life https://www.codeforlife.education/ - basic blockly and then python
+- Glitch - edit the web (?) https://glitch.com/
 
 ## Special scratch projects
 - Snowball fight - https://www.codeclubprojects.org/en-GB/scratch/snowball-fight/
