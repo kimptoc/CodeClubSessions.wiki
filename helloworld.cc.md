@@ -7,3 +7,4 @@ Here are some of the items I found of interest in it.
 - [Quest](http://textadventures.co.uk/quest) - text based adventure game engine. More about design of the game.
 - [Project Quantum](http://community.computingatschool.org.uk/resources/4382) - coding related quizzes, testing understanding.
 - [BCS Scholarship Scheme](http://academy.bcs.org/content/eligibility) [(more)](http://www.computingatschool.org.uk/bcs-scholarship) - help to become an IT/Computer teacher. 
+- [Book/analysis - Stuck in the shallow end](https://mitpress.mit.edu/books/stuck-shallow-end) - Education, Race, and Computing “Students of color may be stuck on the educational 'shallow end' now, [Margolis] writes, but it is possible to end their segregation through systemic reform.”
