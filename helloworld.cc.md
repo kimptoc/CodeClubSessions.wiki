@@ -10,3 +10,5 @@ Here are some of the items I found of interest in it.
 - [Book/analysis - Stuck in the shallow end](https://mitpress.mit.edu/books/stuck-shallow-end) - Education, Race, and Computing “Students of color may be stuck on the educational 'shallow end' now, [Margolis] writes, but it is possible to end their segregation through systemic reform.”
 - Projects done in Scratch and Python
   * [shapes](http://helloworld.cc/2iDeMND)
+  * [shapes](http://helloworld.cc/2iDdOvZ)
+  * [shapes](http://helloworld.cc/2iD8kGx)
