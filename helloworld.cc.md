@@ -17,3 +17,4 @@ Here are some of the items I found of interest in it.
 - Scratch project to [generate shapes](http://code-it.co.uk/2Dshapepatterns), seems simple but builds up
 - [code-it](http://code-it.co.uk/) - lots of useful bits from Phil Bagge
 - [snap](http://snap.berkeley.edu/) - an alternative to scratch, looks very similar.
+- Robots - with microbit?
