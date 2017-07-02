@@ -19,4 +19,4 @@ Here are some of the items I found of interest in it.
 - [snap](http://snap.berkeley.edu/) - an alternative to scratch, looks very similar.
 - Robots, lots of ideas - but want to do it with microbit...
 
-## Issue 1
+## Issue 2
