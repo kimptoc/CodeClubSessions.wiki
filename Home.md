@@ -123,3 +123,6 @@
 
 ## Special scratch projects
 - Snowball fight - https://www.codeclubprojects.org/en-GB/scratch/snowball-fight/
+
+## Magazines
+- [HelloWorld.cc](./helloworld.cc) - https://helloworld.raspberrypi.org/helloworld
