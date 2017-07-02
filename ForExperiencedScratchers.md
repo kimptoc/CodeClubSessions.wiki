@@ -24,6 +24,7 @@ Random ideas...
 - Code.org Star Wars - https://code.org/starwars
 - Trinket.io for Python, HTML and blocks - https://trinket.io/
 - or CodePen - http://codepen.io/
+- or Grok Learning - https://groklearning.com/
 - Erase all Kittens ... https://eraseallkittens.com/
 - X-Ray goggles for web pages - https://webmaker.org/en-US/goggles
 - Teaching Computational Thinking - https://codewordblog.wordpress.com/2017/04/07/teaching-computational-thinking-within-a-code-club/
