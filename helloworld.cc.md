@@ -12,4 +12,4 @@ Here are some of the items I found of interest in it.
   * [projects - shapes](http://helloworld.cc/2iDeMND)
   * [scratch code block images](http://helloworld.cc/2iDd0vZ)
   * [python code](http://helloworld.cc/2iD8kGx)
-- My amazing castle - scratch project. [example](http://helloworld.cc/2jnq73c) and [My Make Believe Castle](http://helloworld.cc/2jnFUPt)
+- My amazing castle - scratch project. [example](http://helloworld.cc/2jnq73c) and [My Make Believe Castle](http://helloworld.cc/2jnFUPt) (old Mac program)
