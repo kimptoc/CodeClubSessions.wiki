@@ -1,0 +1,6 @@
+This magazine is all about coding for kids - from the Code Club/Raspberry Pi foundation.  Free for educators!  See more here - https://helloworld.raspberrypi.org/helloworld
+
+Here are some of the items I found of interest in it.
+
+## Issue 1
+- Greenfoot - modern programming environment
