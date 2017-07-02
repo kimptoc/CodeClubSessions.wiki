@@ -13,3 +13,4 @@ Here are some of the items I found of interest in it.
   * [scratch code block images](http://helloworld.cc/2iDd0vZ)
   * [python code](http://helloworld.cc/2iD8kGx)
 - My amazing castle - scratch project. [example](http://helloworld.cc/2jnq73c) and [My Make Believe Castle](http://helloworld.cc/2jnFUPt) (old Mac program)
+- [Grok Learning](https://groklearning.com/) - an alternative to trinket, with more a lesson based approach
