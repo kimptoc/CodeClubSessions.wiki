@@ -9,6 +9,6 @@ Here are some of the items I found of interest in it.
 - [BCS Scholarship Scheme](http://academy.bcs.org/content/eligibility) [(more)](http://www.computingatschool.org.uk/bcs-scholarship) - help to become an IT/Computer teacher. 
 - [Book/analysis - Stuck in the shallow end](https://mitpress.mit.edu/books/stuck-shallow-end) - Education, Race, and Computing “Students of color may be stuck on the educational 'shallow end' now, [Margolis] writes, but it is possible to end their segregation through systemic reform.”
 - Projects done in Scratch and Python
-  * [shapes](http://helloworld.cc/2iDeMND)
-  * [shapes](http://helloworld.cc/2iDdOvZ)
-  * [shapes](http://helloworld.cc/2iD8kGx)
+  * [projects - shapes](http://helloworld.cc/2iDeMND)
+  * [scratch code block images](http://helloworld.cc/2iDd0vZ)
+  * [python code](http://helloworld.cc/2iD8kGx)
