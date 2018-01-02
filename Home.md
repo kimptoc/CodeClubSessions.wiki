@@ -107,6 +107,7 @@
 - HTML/Javascript online tools
   - https://jsfiddle.net/
   - http://jsbin.com/?html,output
+  - https://www.sitepoint.com/7-code-playgrounds/ - several other options
 - Code Academy - http://www.codecademy.com/schools/curriculum
 - 8 sites that teach to code for free - http://www.infoworld.com/article/2949214/it-training/8-free-sites-that-teach-you-how-to-program.html#slide1
 - Alternative Coding lessons - http://www.toxicode.fr/learn
