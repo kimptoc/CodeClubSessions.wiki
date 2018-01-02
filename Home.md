@@ -121,6 +121,7 @@
 - Code Club shop https://shop.spreadshirt.co.uk/codeclub
 - Code for Life https://www.codeforlife.education/ - basic blockly and then python
 - Glitch - edit the web (?) https://glitch.com/
+- https://barefootcas.org.uk/ - probably for the younger student, as an alternative to Code Club
 
 ## Special scratch projects
 - Snowball fight - https://www.codeclubprojects.org/en-GB/scratch/snowball-fight/
