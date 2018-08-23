@@ -123,6 +123,7 @@
 - Glitch - edit the web (?) https://glitch.com/
 - https://barefootcas.org.uk/ - probably for the younger student, as an alternative to Code Club
 - https://www.primotoys.com/education/ - if you have some budget and younger children, you could try Cubetto
+- https://csunplugged.org/en/ - computing without computers - loads of lesson plans!
 
 ## Special scratch projects
 - Snowball fight - https://www.codeclubprojects.org/en-GB/scratch/snowball-fight/
