@@ -28,3 +28,4 @@ Random ideas...
 - Erase all Kittens ... https://eraseallkittens.com/
 - X-Ray goggles for web pages - https://webmaker.org/en-US/goggles
 - Teaching Computational Thinking - https://codewordblog.wordpress.com/2017/04/07/teaching-computational-thinking-within-a-code-club/
+- Machine Learning for Kids, in Scratch! - https://machinelearningforkids.co.uk/#!/welcome
