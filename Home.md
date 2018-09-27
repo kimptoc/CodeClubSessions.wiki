@@ -132,4 +132,4 @@
 - [HelloWorld.cc](./helloworld.cc) - https://helloworld.raspberrypi.org/helloworld
 
 ## For those moving beyond Scratch
-- [ForExperiencedScratchers]
+- [What to do in year 2 for experienced Scratch-ers](./ForExperiencedScratchers)
