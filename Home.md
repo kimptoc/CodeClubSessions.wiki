@@ -130,3 +130,6 @@
 
 ## Magazines
 - [HelloWorld.cc](./helloworld.cc) - https://helloworld.raspberrypi.org/helloworld
+
+## For those moving beyond Scratch
+- [ForExperiencedScratchers]
