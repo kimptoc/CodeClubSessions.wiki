@@ -30,3 +30,4 @@ Random ideas...
 - Teaching Computational Thinking - https://codewordblog.wordpress.com/2017/04/07/teaching-computational-thinking-within-a-code-club/
 - Machine Learning for Kids, in Scratch! - https://machinelearningforkids.co.uk/#!/welcome
 - Learn SQL - https://selectstarsql.com/frontmatter.html
+- Code Dojo Projects - https://projects.raspberrypi.org/en/coderdojo
