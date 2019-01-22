@@ -1,6 +1,6 @@
 Python language covered per CodeClub project
 
-1. About Me
+### 1. About Me
 * print('') and multi-line using print(''' ... ''')
 * repeat chars - print('&*' * 10)
 * maths - print(3 - 1)
@@ -8,7 +8,7 @@ Python language covered per CodeClub project
 * input - myvar = input('What...')
 * convert to int - int(myvar)
 
-2. Rock, Paper, Scissors 
+### 2. Rock, Paper, Scissors 
 * imports - from random import randint, myvar = randint(1,3)
 * conditional logic, like, note the colons and two space (or tab) indent
 * if myvar == 1:
@@ -18,7 +18,7 @@ Python language covered per CodeClub project
 * else:
 *   othervar = '4'
 
-3. Turtle Race
+### 3. Turtle Race
 * from turtle import *
 * moves - forward(100)
 * write(0)
@@ -27,6 +27,8 @@ Python language covered per CodeClub project
 *   write(step)
 *   forward(20)
 
+
+***
 
 And some useful links
 
