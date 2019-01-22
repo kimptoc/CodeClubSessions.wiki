@@ -32,6 +32,12 @@ Python language covered per CodeClub project
 ### 5. [Colourful Creations](https://projects.raspberrypi.org/en/projects/colourful-creations)
 
 ### 6. [Secret Messages](https://projects.raspberrypi.org/en/projects/secret-messages)
+* find a char in a string - pos = "123".find('2')
+* modulo - %  5 % 2 => 1
+* lookup char pos in string - "123"[2] => "3"
+* loop chars in string 
+* for char in mystring:
+* add to end of string - a='1', b='2', a+=b =>  a is now '12'
 
 ***
 
