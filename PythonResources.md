@@ -1,4 +1,16 @@
-More of a placeholder for now.
+Python language covered per CodeClub project
+
+1. About Me
+* print('') and multi-line using print(''' ... ''')
+* repeat chars - print('&*' * 10)
+* maths - print(3 - 1)
+* variables - myvar = 1
+* input - myvar = input('What...')
+* convert to int - int(myvar)
+
+2. Rock, Paper, Scissors 
+
+And some useful links
 
 * Free ebooks on learning Python - http://readwrite.com/2011/03/25/python-is-an-increasingly-popu
 * Python for Kids - http://www.nostarch.com/pythonforkids
