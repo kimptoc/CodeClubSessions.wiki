@@ -10,9 +10,22 @@ Python language covered per CodeClub project
 
 2. Rock, Paper, Scissors 
 * imports - from random import randint, myvar = randint(1,3)
-* variables
+* conditional logic, like, note the colons and two space (or tab) indent
 * if myvar == 1:
-*    othervar = '2'
+*   othervar = '2'
+* elif myvar == 2:
+*   othervar = '3'
+* else:
+*   othervar = '4'
+
+3. Turtle Race
+* from turtle import *
+* moves - forward(100)
+* write(0)
+* loops, like so - remember colon and indents like above
+* for step in range(5):
+*   write(step)
+*   forward(20)
 
 
 And some useful links
