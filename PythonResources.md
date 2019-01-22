@@ -9,6 +9,11 @@ Python language covered per CodeClub project
 * convert to int - int(myvar)
 
 2. Rock, Paper, Scissors 
+* imports - from random import randint, myvar = randint(1,3)
+* variables
+* if myvar == 1:
+*    othervar = '2'
+
 
 And some useful links
 
