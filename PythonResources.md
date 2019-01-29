@@ -41,6 +41,19 @@ Python language covered per CodeClub project
 
 ***
 
+Astro Pi Challenge - until 20 March 2019
+
+https://trinket.io/mission-zero/classroom-code
+
+https://projects.raspberrypi.org/en/projects/astro-pi-mission-zero/
+
+https://astro-pi.org/missions/zero/faq/
+
+http://esamultimedia.esa.int/docs/edu/European_Astro_Pi_Challenge_Mission_Zero_guidelines.pdf
+
+
+***
+
 And some useful links
 
 * Free ebooks on learning Python - http://readwrite.com/2011/03/25/python-is-an-increasingly-popu
