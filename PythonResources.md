@@ -39,6 +39,52 @@ Python language covered per CodeClub project
 * for char in mystring:
 * add to end of string - a='1', b='2', a+=b =>  a is now '12'
 
+
+### What does this do:
+1?
+```
+a = 1
+```
+2?
+```
+if x < 5:
+   print "The value is OK."
+```
+3?
+```
+for i in [1,2,3,4,5]:
+    print "This is iteration number", i
+```
+4?
+```
+x = 10
+while x >= 0:
+   print "x is still not negative."
+   x = x-1
+```
+5?
+```
+x = input("Please enter a number: ")
+print "The square of that number is", x*x
+```
+6?
+```
+colours = ["red","blue","green"]
+print colour[0]
+```
+7?
+```
+person = { 'first name': "Robin", 'last name': "Hood",
+           'occupation': "Scoundrel" }
+```
+8?
+```
+def square(x):
+    return x*x
+
+print square(2) # Prints out 4
+```
+
 ***
 
 Astro Pi Challenge - until 20 March 2019
