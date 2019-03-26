@@ -62,3 +62,4 @@ And some useful links
 * http://jupyter.org/ - more for data analysis - but might be of interest
 * http://interactivepython.org/runestone/static/StudentCSP/index.html - interactive ebook to learn python
 * http://omz-software.com/pythonista/docs/ios/index.html - Pythonista (iOS Python app), including ios specific modules.
+* https://www.idi.ntnu.no/~mlh/hetland_org/writing/instant-python.html - instant python
