@@ -31,3 +31,4 @@ Random ideas...
 - Machine Learning for Kids, in Scratch! - https://machinelearningforkids.co.uk/#!/welcome
 - Learn SQL - https://selectstarsql.com/frontmatter.html
 - Code Dojo Projects - https://projects.raspberrypi.org/en/coderdojo
+- GP Blocks - advanced scratch type option - http://gpblocks.org/gallery/
