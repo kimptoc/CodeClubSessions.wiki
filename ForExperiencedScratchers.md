@@ -17,6 +17,7 @@ Random ideas...
 - or meteor direct - https://www.meteor.com/
 - Devoxx4kids - http://www.devoxx4kids.org/ - for teenagers
 - Minecraft modding - https://github.com/AdityaGupta1/minecraft-modding-book
+- Minecraft, Python and Raspberry Pi - https://projects.raspberrypi.org/en/projects/getting-started-with-minecraft-pi
 - Nodebots? http://www.sitepoint.com/an-introduction-to-nodebots/
 - Arduino - http://adilmoujahid.com/posts/2015/07/practical-introduction-iot-arduino-nodejs-plotly/
 - Ohbot - http://ohbot.weebly.com/
