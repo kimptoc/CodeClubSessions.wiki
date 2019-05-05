@@ -32,3 +32,4 @@ Random ideas...
 - Learn SQL - https://selectstarsql.com/frontmatter.html
 - Code Dojo Projects - https://projects.raspberrypi.org/en/coderdojo
 - GP Blocks - advanced scratch type option - http://gpblocks.org/gallery/
+- scratch with microbit - https://microbit.org/scratch/
