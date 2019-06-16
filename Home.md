@@ -52,6 +52,8 @@
 
   4.    Wrap-up – "show and tell" - demonstrate one or two projects that were worked on (ideally by the child themselves), feedback, what’s in next session
 
+## Alternative formats
+- CodeClubDay - several sessions in one day with different classes, like a taster for Code Club
  
 ## Admin
 - Student account on Scratch website: our school is not keen on this – kids to save work offline, to their network drive. You can use Scratch without an account. Questions: How can they look at stuff at home - Email themselves...?
