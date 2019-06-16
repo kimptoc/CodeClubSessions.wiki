@@ -1,14 +1,14 @@
 # Code Club Day - projects for each year group:
 
 <details>
-  <summary>Year 3</summary>
+  <summary><b>Year 3</b></summary>
   
 Project: https://projects.raspberrypi.org/en/projects/jazzy-jumpers
 
 Starter: http://jumpto.cc/jazzy-go
 
 <details>
-  <summary>Year 3 => More...</summary>
+  <summary> => More...</summary>
 
 - Alternate/easier: Mosquito patrol - https://projects.raspberrypi.org/en/projects/cd-sebento-scratch-1
 - Alternate/harder: Space maze - https://projects.raspberrypi.org/en/projects/space-maze
@@ -18,14 +18,14 @@ Starter: http://jumpto.cc/jazzy-go
 </details>
 
 <details>
-  <summary>Year 4</summary>
+  <summary><b>Year 4</b></summary>
   
 Project: Scratch cat skiing - https://projects.raspberrypi.org/en/projects/scratch-cat-goes-skiing
 
 Starter: http://rpf.io/skiingon
 
 <details>
-  <summary>Year 4 => More...</summary>
+  <summary> => More...</summary>
 
 - Alternate: Pattern pen - https://projects.raspberrypi.org/en/projects/cd-intermediate-scratch-sushi
   
@@ -34,16 +34,32 @@ Starter: http://rpf.io/skiingon
 </details>
 
 <details>
-  <summary>Year 5</summary>
+  <summary><b>Year 5</b></summary>
   
 Project: Falling stars - https://projects.raspberrypi.org/en/projects/cd-advanced-scratch-sushi
 
 Starter: http://dojo.soy/advanced-scratch
 
 <details>
-  <summary>Year 5 => More...</summary>
+  <summary> => More...</summary>
 
 - Alternate: Binary Hero - https://projects.raspberrypi.org/en/projects/binary-hero
+  
+</details>
+
+</details>
+
+<details>
+  <summary><b>Year 6</b></summary>
+  
+Project: Fart catcher - https://projects.raspberrypi.org/en/projects/cd-sebento-scratch-3
+
+Starter: http://dojo.soy/platform-starter
+
+<details>
+  <summary> => More...</summary>
+
+- Alternate: Flower generator - https://projects.raspberrypi.org/en/projects/flower-generator
   
 </details>
 
