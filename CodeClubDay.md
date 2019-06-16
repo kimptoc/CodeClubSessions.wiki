@@ -1,5 +1,7 @@
 # Code Club Day - projects for each year group:
 
+***
+
 <details>
   <summary><b>Year 3</b></summary>
   
@@ -17,6 +19,8 @@ Starter: http://jumpto.cc/jazzy-go
 
 </details>
 
+***
+
 <details>
   <summary><b>Year 4</b></summary>
   
@@ -32,6 +36,8 @@ Starter: http://rpf.io/skiingon
 </details>
 
 </details>
+
+***
 
 <details>
   <summary><b>Year 5</b></summary>
@@ -49,6 +55,8 @@ Starter: http://dojo.soy/advanced-scratch
 
 </details>
 
+***
+
 <details>
   <summary><b>Year 6</b></summary>
   
@@ -64,5 +72,7 @@ Starter: http://dojo.soy/platform-starter
 </details>
 
 </details>
+
+***
 
 <http://bit.ly/codeclubday>
