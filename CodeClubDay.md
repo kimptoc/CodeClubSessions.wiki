@@ -14,3 +14,19 @@ Starter: http://jumpto.cc/jazzy-go
 </details>
 
 </details>
+
+<details>
+  <summary>Year 4</summary>
+  
+Project: Scratch cat skiing - https://projects.raspberrypi.org/en/projects/scratch-cat-goes-skiing
+
+Starter: http://rpf.io/skiingon
+
+<details>
+  <summary>Year 4 => More...</summary>
+
+- Alternate: Pattern pen - https://projects.raspberrypi.org/en/projects/cd-intermediate-scratch-sushi
+  
+</details>
+
+</details>
