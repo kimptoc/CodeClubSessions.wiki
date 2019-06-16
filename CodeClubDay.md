@@ -64,3 +64,5 @@ Starter: http://dojo.soy/platform-starter
 </details>
 
 </details>
+
+<http://bit.ly/codeclubday>
