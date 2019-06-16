@@ -42,7 +42,7 @@
   7.    Wrap up – feedback, what did they like/dislike, "everyone worked hard", will complete this next lesson (if not completed).  Maybe demo the next project now, as a taster?
 
   8.    NOTE: Its unlikely that they will complete the first lesson.  So probably that's to be done in the next session, probably working individually.
- 
+
 ## Subsequent Sessions
   1.    Intro – who we are, what we are going to do today (optional - usually they just dive into things before we arrive)
 
@@ -53,7 +53,7 @@
   4.    Wrap-up – "show and tell" - demonstrate one or two projects that were worked on (ideally by the child themselves), feedback, what’s in next session
 
 ## Alternative formats
-- CodeClubDay - several sessions in one day with different classes, like a taster for Code Club
+- [CodeClubDay](CodeClubDay) - several sessions in one day with different classes, like a taster for Code Club
  
 ## Admin
 - Student account on Scratch website: our school is not keen on this – kids to save work offline, to their network drive. You can use Scratch without an account. Questions: How can they look at stuff at home - Email themselves...?
