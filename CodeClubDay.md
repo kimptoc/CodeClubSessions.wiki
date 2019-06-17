@@ -89,15 +89,17 @@ Starter: http://dojo.soy/platform-starter
 <details>
   <summary><b>Notes</b></summary>
 
-At start 
+Before
 - bring up this page for shortcuts
 - logon to class scratch account
-- what is session about
+
+At start 
+- what is session about, computers, coding
 - Stickers for each student with their name on and volunteers too.
 - pen/sticker?
 - Video
 - Intros - who are we
-- Logon to Scratch (username/password)
+- get class to Logon to Scratch (username/password)
 - Start project on board...
 
 At end
