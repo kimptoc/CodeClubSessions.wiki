@@ -6,7 +6,9 @@
 
 <details>
   <summary><b>Year 3</b></summary>
-  
+
+Intro Video: https://www.youtube.com/watch?v=aTkoei6-uGU (1mins)  
+ 
 Project: https://projects.raspberrypi.org/en/projects/jazzy-jumpers
 
 Starter: http://jumpto.cc/jazzy-go
@@ -26,6 +28,8 @@ Starter: http://jumpto.cc/jazzy-go
 <details>
   <summary><b>Year 4</b></summary>
   
+Intro Video: https://www.youtube.com/watch?v=thbgMU5oo-U (2 mins) 
+
 Project: Scratch cat skiing - https://projects.raspberrypi.org/en/projects/scratch-cat-goes-skiing
 
 Starter: http://rpf.io/skiingon
@@ -44,6 +48,8 @@ Starter: http://rpf.io/skiingon
 <details>
   <summary><b>Year 5</b></summary>
   
+Intro Video: https://www.youtube.com/watch?v=S8qub6aPysM (3mins)
+
 Project: Falling stars - https://projects.raspberrypi.org/en/projects/cd-advanced-scratch-sushi
 
 Starter: http://dojo.soy/advanced-scratch
@@ -62,6 +68,8 @@ Starter: http://dojo.soy/advanced-scratch
 <details>
   <summary><b>Year 6</b></summary>
   
+Intro Video: https://youtu.be/mCq8-xTH7jA (5mins) 
+
 Project: Fart catcher - https://projects.raspberrypi.org/en/projects/cd-sebento-scratch-3
 
 Starter: http://dojo.soy/platform-starter
