@@ -86,4 +86,28 @@ Starter: http://dojo.soy/platform-starter
 
 ***
 
+<details>
+  <summary><b>Notes</b></summary>
+
+At start 
+- bring up this page for shortcuts
+- logon to class scratch account
+- what is session about
+- Stickers for each student with their name on and volunteers too.
+- pen/sticker?
+- Video
+- Intros - who are we
+- Logon to Scratch (username/password)
+- Start project on board...
+
+At end
+- show an example of work done
+- all worked really hard, well done!
+- metal badge
+
+</details>
+
+
+***
+
 <http://bit.ly/codeclubday>
