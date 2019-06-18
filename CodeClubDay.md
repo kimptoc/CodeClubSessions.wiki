@@ -100,9 +100,10 @@ At start
 - Video
 - Intros - who are we
 - get class to Logon to Scratch (username/password)
-- Start project on board...
+- Start project on board... (how to save!)
 
 At end
+- save work!
 - show an example of work done
 - all worked really hard, well done!
 - metal badge
