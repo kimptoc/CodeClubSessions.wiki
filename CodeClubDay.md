@@ -110,7 +110,14 @@ At end
 
 </details>
 
+***
 
+<details>
+  <summary><b>Lessons learned</b></summary>
+
+... must fill this out.
+
+</details>
 ***
 
 <http://bit.ly/codeclubday>
