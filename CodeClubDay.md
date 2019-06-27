@@ -2,6 +2,7 @@
 
 <https://scratch.mit.edu/>
 
+(click on the triangles/titles below to expand them and see more)
 
 ***
 
