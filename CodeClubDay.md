@@ -92,6 +92,14 @@ Starter: http://dojo.soy/platform-starter
 Before
 - bring up this page for shortcuts
 - logon to class scratch account
+- had 6 volunteers for classes that ranged in size from 20 to 30.
+- one volunteer (me) stood at the front doing the intro/talking bits.
+- the organised with the school that we would be in one room and that the teachers would bring their class to us. In this kind of rota:
+  - 9.45 – 10.40 – Year 3
+  - 10.45 – 11.40 – Year 5
+  - 11.45 – 12.40 – year 6
+  - 13.45 – 14.40 – Year 4
+
 
 At start 
 - what is session about, computers, coding
