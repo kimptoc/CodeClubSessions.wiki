@@ -108,6 +108,8 @@ At end
 - all worked really hard, well done!
 - metal badge
 
+All Raspberry Pi projects can be found here - https://projects.raspberrypi.org/en/projects
+
 </details>
 
 ***
@@ -115,9 +117,18 @@ At end
 <details>
   <summary><b>Lessons learned</b></summary>
 
-... must fill this out.
+- had some tech issues at the start, only 15 laptops (not 30 for the full class), but also had 15 ipads.
+- had further tech issues in that the new Scratch did not work on the laptops through the school firewall/protections, but worked on iPads :)
+- had some issues with scaling/zooming on the iPads, making it tricky to find code blocks. 
+- not sure the videos at the start helped.  Probably better to jump right into  after the intros.
+- Per project:
+  - YR3/Jazzy Jumpers - think was quite tricky for them, would recommend a more basic project for students with little Scratch knowledge.
+  - YR4/Scratch cat skiing - this was a little hard, but generally made progress. One gotcha was the script tells them to use left/right buttons. Worked around this by adding on screen buttons for left/right.
+  - YR5/tried Falling Stars, but was tough going, little progress made - not a good choice for this group. It is a Coder Dojo project, which probably works better with an older group with more time.  
+  - YR6/switched to Flower Generator - some students made good progress, most got something basic working.  Good result.
 
 </details>
+
 ***
 
 <http://bit.ly/codeclubday>
